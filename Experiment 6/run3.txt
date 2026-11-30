@@ -1,0 +1,14 @@
+GPU: NVIDIA RTX 4500 Ada Generation (compute capability 8.9)
+
+=== PART A: Matrix transpose (N = 4096) ===
+Uncoalesced :    0.719 ms |   186.6 GB/s | PASS
+Coalesced   :    0.370 ms |   363.2 GB/s | PASS
+Speedup (uncoalesced / coalesced) = 1.95x
+
+=== PART B: Naive matrix multiplication (N = 1024) ===
+Naive matmul:    0.902 ms |  2381.5 GFLOPS | PASS
+
+=== SUMMARY ===
+Transpose uncoalesced : 0.719 ms
+Transpose coalesced   : 0.370 ms
+Naive matmul          : 0.902 ms

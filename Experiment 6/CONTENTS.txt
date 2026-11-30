@@ -1,0 +1,4 @@
+Experiment 6 submission package
+
+Includes CUDA source and executable, three UTF-8 run logs, robust plotting script, CSV summary, five generated graphs, detailed README, and labeled screenshots.
+No instructor experiment manual was provided with the uploaded material.

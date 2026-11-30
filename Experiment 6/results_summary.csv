@@ -1,0 +1,4 @@
+run,uncoalesced_ms,uncoalesced_gbps,coalesced_ms,coalesced_gbps,speedup,matmul_ms,matmul_gflops
+Run 1,0.719,186.7,0.368,364.7,1.95,0.898,2391.5
+Run 2,0.719,186.6,0.37,362.9,1.94,0.892,2407.2
+Run 3,0.719,186.6,0.37,363.2,1.95,0.902,2381.5
